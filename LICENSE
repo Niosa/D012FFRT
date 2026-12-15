@@ -1,0 +1,127 @@
+LICENSE — Dissidia 012 Final Fantasy HD Enhanced Project
+An unofficial fan project. Not affiliated with or endorsed by Square Enix.
+
+======================================================================
+1. SCOPE — WHAT THIS LICENSE COVERS, AND WHAT IT DOES NOT
+======================================================================
+
+This license applies ONLY to the original contributions made for this
+project by its contributors: the custom/replacement textures, edits,
+and other original material they created for this project (the
+"Project Contributions"), as identified in NOTICE and AUTHORS.
+
+This license does NOT claim, transfer, or license any rights in:
+
+  a) Square Enix assets or intellectual property, including the
+     underlying game, its original textures and artwork, characters,
+     logos, trademarks, music, data, or any other Square Enix
+     material this project replaces, references, or is played with.
+     No rights in Square Enix material are granted by this license,
+     and nothing here asserts ownership of it. Use of Square Enix
+     material remains subject to Square Enix's rights and applicable
+     law, for which the user/distributor is solely responsible.
+
+  b) Third-party material incorporated by attribution (for example
+     the sources listed in Credits.txt / NOTICE). Such material
+     remains under its own license/terms, which must be complied
+     with separately. This license does not relicense it.
+
+Where a file inseparably combines a Project Contribution with
+Square Enix or third-party material, this license covers only the
+contributor's original additions, and grants no rights in the
+underlying material.
+
+======================================================================
+2. LICENSE FOR PROJECT CONTRIBUTIONS
+======================================================================
+
+The Project Contributions are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+======================================================================
+3. IRREMOVABLE ATTRIBUTION — ALL CONTRIBUTORS, IN EVERY FORK
+======================================================================
+
+Attribution is a fundamental, non-waivable condition of this license.
+It protects every contributor, not only the project founder.
+It cannot be removed, altered, hidden, obscured, or separated
+from the work.
+
+Every fork, copy (in whole or substantial part), redistribution, or
+derivative work MUST:
+
+  1. Retain LICENSE, NOTICE, AUTHORS, and Credits.txt, intact and
+     at the repository root (or equivalent top-level location) in
+     every redistribution — including every GitHub fork or mirror.
+
+  2. Retain, prominently visible (e.g. in the repository README,
+     credits file/screen, installer, download/store page), the full
+     attribution chain from NOTICE and AUTHORS: the original author
+     and every contributor credited there, by the names/links given.
+
+  3. Carry the attribution chain forward, complete and unaltered,
+     to all recipients. Add your own name for your own changes IN
+     ADDITION TO prior contributors — never instead of them, and
+     never by removing or renaming prior entries.
+
+  4. Add each new contributor to AUTHORS when their contribution is
+     included, preserving all prior entries exactly as written.
+
+  5. Not remove, alter, obscure, summarise away, or relocate the
+     attribution where it cannot reasonably be seen. Credit given
+     only privately, only on request, or only in a form separated
+     from the work does NOT comply.
+
+  6. Indicate changes made, in addition to — never instead of —
+     the original attribution (CC BY-SA 4.0 s.3(a)(1)(B)).
+
+On GitHub specifically: do not delete or rename LICENSE, NOTICE,
+AUTHORS, or Credits.txt; do not delete the credits section of the
+README; and keep prior contributors' names in AUTHORS in addition
+to your own GitHub username/commit attribution. Git commit history
+must not be relied on as a substitute for these notices.
+
+======================================================================
+4. CONTRIBUTORS — INBOUND = OUTBOUND
+======================================================================
+
+By submitting an original contribution (texture, edit, artwork,
+code, documentation) for inclusion in this project — e.g. by pull
+request, patch, or file upload intended for the project — the
+contributor licenses that contribution under CC BY-SA 4.0 on the
+terms of this LICENSE, and agrees to be credited in AUTHORS.
+Contributors retain copyright in their own contributions; this
+section is a license grant, not a transfer of ownership, and it
+does not require assignment. No contribution is accepted on
+confidential or credit-free terms.
+
+Third-party / source artwork that a contributor did not create must
+NOT be submitted as their own contribution; its original source and
+license must be recorded in Credits.txt/NOTICE instead.
+
+======================================================================
+5. DERIVATIVES, SHAREALIKE, TERMINATION
+======================================================================
+
+Derivatives of Project Contributions must be distributed under
+CC BY-SA 4.0 (or a compatible later version) with this same
+irremovable-attribution requirement carried forward. ShareAlike
+applies to the Project Contributions only; it does not purport to
+relicense Square Enix or third-party material excluded in s.1.
+
+Removing or failing to preserve attribution is a breach. Under
+CC BY-SA 4.0 s.6, this license then terminates AUTOMATICALLY for
+the breaching party: no rights remain to use, copy, modify, or
+distribute the Project Contributions, and further use is copyright
+infringement by the contributor(s) whose rights were removed.
+Rights reinstate only as provided in CC BY-SA 4.0 s.6.
+
+======================================================================
+6. DISCLAIMER
+======================================================================
+
+Project Contributions are provided "AS IS", without warranty of any
+kind, express or implied. This license grants no rights in Square
+Enix material (s.1) and is not legal advice. Contributors are not
+liable for any claim or damages arising from use of this project.
